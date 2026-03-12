@@ -37,7 +37,7 @@ Taskify <COMMAND>
 
 ### Examples
 
-```bash
+```
 # Add tasks
 Taskify add do leetcode
 Taskify add do leetcode, do homework, buy groceries
