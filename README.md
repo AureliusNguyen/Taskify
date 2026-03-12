@@ -59,7 +59,7 @@ Taskify rm 1
 Taskify rm done
 
 # Search
-Taskify search leecode
+Taskify search leetcode
 ```
 
 ## Storage
